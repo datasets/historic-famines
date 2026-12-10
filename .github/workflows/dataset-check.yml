@@ -1,0 +1,23 @@
+name: Dataset check
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: node build.ts
+      - run: git diff --exit-code -- data/
+      - run: node scripts/run-dataset-check.mjs --new
+      - run: node scripts/data-gate.mjs . --base HEAD^

@@ -1,0 +1,184 @@
+{
+  "name": "historic-famines",
+  "title": "Historic famines and mass starvation, 1870–2024",
+  "description": "88 page-located events from the World Peace Foundation historical famine catalogue, preserving mortality qualifiers and source errors. A frozen transcription of the December 2024 table posted in January 2025.",
+  "status": "structured",
+  "licenses": [
+    {
+      "name": "No licence stated",
+      "title": "World Peace Foundation copyright; no explicit data reuse licence stated",
+      "path": "https://worldpeacefoundation.org/project/history-future-of-famine/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "World Peace Foundation — Historic Famines, synthesis table (December 2024; posted January 2025)",
+      "path": "https://worldpeacefoundation.org/wp-content/uploads/2025/01/Historic-Famines-synthesis-table-191224.pdf"
+    },
+    {
+      "title": "Alex de Waal, Jennifer Hatton and Yael Krifcher — Famine Datasets Methodological Annex (May 2025)",
+      "path": "https://worldpeacefoundation.org/wp-content/uploads/2025/05/Famine-dataset-Methods-updated-20250515.pdf"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-10",
+    "gate": {
+      "minRows": 88,
+      "key": "event_id",
+      "maxKeyLoss": 0
+    }
+  },
+  "resources": [
+    {
+      "name": "events",
+      "title": "Famine and mass-starvation event catalogue",
+      "path": "data/events.csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "event_id",
+            "type": "string",
+            "description": "Stable identifier tied to PDF table order, not an upstream identifier."
+          },
+          {
+            "name": "date_source",
+            "type": "string",
+            "description": "Exact date string printed in PDF, including known apparent errors and star."
+          },
+          {
+            "name": "year_start",
+            "type": "year",
+            "description": "First four digits of source date; uncorrected even when the source date is flagged."
+          },
+          {
+            "name": "year_end",
+            "type": "year",
+            "description": "Expanded source end year; empty for four ambiguous source dates. Not a verified historical endpoint."
+          },
+          {
+            "name": "location",
+            "type": "string",
+            "description": "Source event/location label; historical names retained, whitespace joined."
+          },
+          {
+            "name": "excess_deaths_source",
+            "type": "string",
+            "description": "Original printed mortality string, including commas, parentheses, plus and star markers."
+          },
+          {
+            "name": "excess_deaths_estimate",
+            "type": "integer",
+            "description": "Source point estimate or lower-bound value in deaths, not an uncertainty interval; empty for malformed 1,000,00."
+          },
+          {
+            "name": "estimate_is_lower_bound",
+            "type": "boolean",
+            "description": "True only when the source explicitly prints a plus sign. Star alone does not establish a lower bound."
+          },
+          {
+            "name": "source_starred",
+            "type": "boolean",
+            "description": "Source star: minimum number, ongoing crisis, or case under ongoing active investigation; these meanings cannot be separated from the table."
+          },
+          {
+            "name": "below_catalogue_threshold",
+            "type": "boolean",
+            "description": "True when source puts mortality in parentheses, denoting a selected case below 100000 deaths."
+          },
+          {
+            "name": "source_page",
+            "type": "integer",
+            "description": "One-based synthesis PDF page, identifying the Date/Location/Excess deaths row."
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "Primary synthesis PDF with page fragment."
+          },
+          {
+            "name": "quality_note",
+            "type": "string",
+            "description": "Explicit source ambiguity or merged-cell date interpretation; empty means no such note, not verified accuracy."
+          }
+        ],
+        "primaryKey": [
+          "event_id"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "largest-recorded-estimates",
+      "title": "Ten largest mortality estimates in the WPF catalogue (not a ranking of all famines)",
+      "specType": "vega-lite",
+      "resources": [
+        "events"
+      ],
+      "spec": {
+        "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+        "transform": [
+          {
+            "filter": "isValid(datum.excess_deaths_estimate)"
+          },
+          {
+            "window": [
+              {
+                "op": "rank",
+                "as": "rank"
+              }
+            ],
+            "sort": [
+              {
+                "field": "excess_deaths_estimate",
+                "order": "descending"
+              }
+            ]
+          },
+          {
+            "filter": "datum.rank <= 10"
+          }
+        ],
+        "mark": {
+          "type": "point",
+          "filled": true,
+          "size": 90
+        },
+        "encoding": {
+          "x": {
+            "field": "excess_deaths_estimate",
+            "type": "quantitative",
+            "title": "Estimated excess deaths (source point estimates)",
+            "axis": {
+              "format": "~s"
+            }
+          },
+          "y": {
+            "field": "location",
+            "type": "nominal",
+            "sort": "-x",
+            "title": null
+          },
+          "tooltip": [
+            {
+              "field": "location",
+              "type": "nominal"
+            },
+            {
+              "field": "date_source",
+              "type": "nominal"
+            },
+            {
+              "field": "excess_deaths_source",
+              "type": "nominal"
+            }
+          ]
+        },
+        "width": "container",
+        "height": 320
+      }
+    }
+  ]
+}

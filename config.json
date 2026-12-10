@@ -1,0 +1,18 @@
+{
+  "contentExclude": [
+    "archive",
+    "archive/**",
+    "scripts",
+    "scripts/**",
+    "site",
+    "site/**",
+    "node_modules",
+    "node_modules/**",
+    "AGENTS.md",
+    "build.ts",
+    "package.json",
+    "package-lock.json",
+    ".github",
+    ".github/**"
+  ]
+}

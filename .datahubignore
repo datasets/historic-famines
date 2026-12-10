@@ -1,0 +1,8 @@
+archive/
+scripts/
+site/
+AGENTS.md
+build.ts
+package.json
+package-lock.json
+.github/

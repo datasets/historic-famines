@@ -1,0 +1,52 @@
+{
+  "files": [
+    {
+      "path": "archive/historic-famines-synthesis.pdf",
+      "url": "https://worldpeacefoundation.org/wp-content/uploads/2025/01/Historic-Famines-synthesis-table-191224.pdf",
+      "retrieved": "2026-12-10",
+      "bytes": 139750,
+      "sha256": "1addabf771875e9054c608ded41db8172290704719d1d5c1529da7d0f19c03a9",
+      "role": "source snapshot"
+    },
+    {
+      "path": "archive/historic-famines-synthesis.txt",
+      "url": null,
+      "retrieved": "2026-12-10",
+      "bytes": 14776,
+      "sha256": "67a73dbc76dd30fa50d742863a9e8b813516856779e8f3b6a34d69b4d5e9e380",
+      "role": "derived PDF text or manual page-located transcription"
+    },
+    {
+      "path": "archive/methods.pdf",
+      "url": "https://worldpeacefoundation.org/wp-content/uploads/2025/05/Famine-dataset-Methods-updated-20250515.pdf",
+      "retrieved": "2026-12-10",
+      "bytes": 172268,
+      "sha256": "97cb30f8c1305ec5465fe821c6d8ee87bfca7b0d61950ece08fb692901064437",
+      "role": "source snapshot"
+    },
+    {
+      "path": "archive/methods.txt",
+      "url": null,
+      "retrieved": "2026-12-10",
+      "bytes": 32490,
+      "sha256": "b8255a91d8178c61c109e0942875dcd79ecbbeead0a5bacd212666b3b22eaf92",
+      "role": "derived PDF text or manual page-located transcription"
+    },
+    {
+      "path": "archive/source-page.html",
+      "url": "https://worldpeacefoundation.org/project/history-future-of-famine/",
+      "retrieved": "2026-12-10",
+      "bytes": 159476,
+      "sha256": "e199cb280ca7399f6634b44668e17dc8c52411ab62bc0dc0a3ecb1ff2201c2bc",
+      "role": "source snapshot"
+    },
+    {
+      "path": "archive/transcription.tsv",
+      "url": null,
+      "retrieved": "2026-12-10",
+      "bytes": 3604,
+      "sha256": "dc2ca68b840e84c9827e079c68119dc3cabb890e19938007c9b9d37ec5b7509b",
+      "role": "derived PDF text or manual page-located transcription"
+    }
+  ]
+}

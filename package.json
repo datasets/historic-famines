@@ -1,0 +1,11 @@
+{
+  "name": "historic-famines-build",
+  "private": true,
+  "description": "Build-only pinned MDX compiler; this package is not published.",
+  "type": "module",
+  "devDependencies": {
+    "@mdx-js/mdx": "3.1.1",
+    "remark-gfm": "4.0.1",
+    "remark-math": "6.0.0"
+  }
+}

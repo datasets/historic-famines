@@ -1,0 +1,89 @@
+source_page	date_source	location	excess_deaths_source
+1	1876-78	India (Madras, southern India, Bombay)	6,100,000
+1	1888-89	India (north Bihar)	250,000
+1	1896-97	India (Madras, Bombay Deccan, Bengal, Central provinces)	5,500,000
+1	1899-1901	India (Bombay, Central Provinces)	1,000,00
+2	1876-79	China (Shanzi, Henah, Shandong, Zhili)	9,400,000
+2	1897-1901	China (north)	1,000,000
+2	1888-92	Sudan (Sanat Sita)	1,500,000
+2	1888-92	Ethiopia (Qifu Ken)	1,500,000
+2	1896-1900	East Africa	100,000+
+2	1899-1902	South Africa (Boer War)	(75,000)
+2	1899-1905	Congo Free State	1,300,000
+2	1904	German South West Africa	(80,000)
+2	1905-07	Tanganyika (Mau Mau)	300,000
+2	1910-13	Somali peninsula	100,000+
+2	1913-14	West African Sahel	800,000
+2	1913-14	Sudan	100,000+
+2	1870-12	Persia (Iran)	500,000
+2	1876-19	Brazil (northeast)	500,000
+2	1894-16	Armenians	100,000+
+2	1912-23	Greeks and Assyrians	200,000
+2	1915-16	Armenians	400,000
+2	1919	Armenia	200,000
+2	1895-98	Cuba (US-Spanish war)	155,000
+3	1899-1902	Philippines	775,000
+3	1914-16	German East Africa	300,000
+3	1914-18	Serbia and the Balkans	1,000,000
+3	1915-18	Austria-Hungary (Galicia)	465,000
+3	1915-18	Greater Syria	500,000
+3	1917-19	Germany	763,000
+3	1917-19	Persia	455,200
+3	1891-95	Russia	1,300,000
+3	1918-20	USSR (Northern Russia)	4,000,000
+3	1921-22	USSR (Southern Russia & Ukraine)	5,200,000
+3	1931-33	USSR (Southern Russia)	1,500,000
+3	1931-33	USSR (Ukraine, Holodomor)	3,000,000
+3	1931-33	USSR (Kazakhstan)	1,500,000
+3	1920-21	China (Henan, Shanxi, Shandong and Zhili)	500,000
+3	1928-30	China (Gansu, Shanxi, Henan, Shandong and Zhili)	10,000,000
+3	1934-37	China (Sichuan)	5,000,000
+3	1937-45	China (Henan, Hebei, Shandong)	5,000,000
+4	1941-45	Starvation of Japanese soldiers	1,400,000
+4	1942-45	Indonesia (Java)	2,400,000
+4	1942-44	India (Bengal)	3,000,000
+4	1944-45	Vietnam	1,000,000
+4	1939-45	Poland (Polish civilians)	500,000
+4	1939-45	Poland (Jews)	1,000,000
+4	1941-44	Soviet PoWs	3,300,000
+4	1941-44	Siege of Leningrad	1,000,000
+4	1941-44	Ukraine, western Russia & Belarus	4,100,000
+4	1939-42	Spain	200,000
+4	1939-45	USSR (deportations of ethnic minorities)	560,000
+4	1941-45	USSR (hunger in general population)	540,000
+4	1941-47	USSR (German PoWs during & after WW II)	1,100,000
+4	1941-44	Greece	300,000
+4	1944-45	Netherlands ‘Hunger Winter’	(23,000)
+4	1945-47	Eastern Europe (displaced & stateless persons)	250,000
+4	1946-47	USSR (Moldova, Ukraine, Russia, Belarus)	1,100,000
+5	1958-62	China (nationwide)	36,000,000
+5	1975	China (Henan)	230,000
+5	1975-79	Cambodia	1,210,000
+5	1995-97	North Korea	330,000
+5	1974	Bangladesh	1,500,000
+5	1975-79	East Timor	103,000
+5	1958	Ethiopia (Tigray)	100,000
+5	1968-70	Nigeria (Biafra)	1,300,000
+5	1969-74	Sahel (Mauritania, Mali, Niger nomadic population)	101,000
+5	1973-74	Ethiopia (Wollo, Ogaden)	200,000
+5	1980	Uganda (Karamoja)	(35,000)
+5	1981-85	Mozambique	300,000
+5	1983-85	Ethiopia (Tigray, Wollo, southern & eastern areas)	800,000
+5	1984-85	Sudan (Darfur, Kordofan, Red Sea)	240,000
+5	2002	Malawi	(3,000)
+5	2005	Niger	(40,000)
+5	1987-88	Sudan (south and IDPs)	250,000
+5	1991-93	Somalia	240,000
+6	1992-94	Sudan (Nuba Mountains, Upper Nile)	225,000
+6	1998-89	Sudan (Bahr al Ghazal)	(70,000)
+6	1998-2007	Democratic Republic of Congo (eastern)	290,000*
+6	2003-05	Sudan (Darfur)	200,000
+6	2003-06	Uganda (Acholi areas)	100,000
+6	2011-12	Somalia (south-central)	258,000
+6	2012-23	Syria	268,000*
+6	2014-18	South Sudan	193,000*
+6	2016-19	Nigeria (Boko Haram war)	340,000
+6	2016-21	Yemen	223,000*
+6	2020-23	Central African Republic	553,000*
+6	2021-23	Ethiopia (Tigray)	336,000*
+6	2023-24*	Sudan	100,000*+
