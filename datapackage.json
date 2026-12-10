@@ -121,7 +121,11 @@
         "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
         "transform": [
           {
-            "filter": "isValid(datum.excess_deaths_estimate)"
+            "filter": "datum.excess_deaths_estimate !== null && datum.excess_deaths_estimate !== ''"
+          },
+          {
+            "calculate": "toNumber(datum.excess_deaths_estimate)",
+            "as": "deaths_numeric"
           },
           {
             "window": [
@@ -132,7 +136,7 @@
             ],
             "sort": [
               {
-                "field": "excess_deaths_estimate",
+                "field": "deaths_numeric",
                 "order": "descending"
               }
             ]
@@ -148,7 +152,7 @@
         },
         "encoding": {
           "x": {
-            "field": "excess_deaths_estimate",
+            "field": "deaths_numeric",
             "type": "quantitative",
             "title": "Estimated excess deaths (source point estimates)",
             "axis": {
