@@ -112,7 +112,7 @@
   "views": [
     {
       "name": "largest-recorded-estimates",
-      "title": "Ten largest mortality estimates in the WPF catalogue (not a ranking of all famines)",
+      "title": "The ten deadliest famines since 1870",
       "specType": "vega-lite",
       "resources": [
         "events"
@@ -143,27 +143,33 @@
           },
           {
             "filter": "datum.rank <= 10"
+          },
+          {
+            "calculate": "datum.location + ', ' + datum.date_source",
+            "as": "label"
           }
         ],
         "mark": {
-          "type": "point",
-          "filled": true,
-          "size": 90
+          "type": "bar",
+          "color": "#7f1d1d"
         },
         "encoding": {
           "x": {
             "field": "deaths_numeric",
             "type": "quantitative",
-            "title": "Estimated excess deaths (source point estimates)",
+            "title": "Estimated excess deaths (millions)",
             "axis": {
               "format": "~s"
             }
           },
           "y": {
-            "field": "location",
+            "field": "label",
             "type": "nominal",
             "sort": "-x",
-            "title": null
+            "title": null,
+            "axis": {
+              "labelLimit": 330
+            }
           },
           "tooltip": [
             {
