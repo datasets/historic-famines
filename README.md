@@ -1,4 +1,4 @@
-China's famine of 1958–62 killed about 36 million people, more than the next three deadliest famines together; the 88 episodes since 1870 add up to about 140 million excess deaths. A catalogue of 88 historical famines and episodes of mass starvation, transcribed from the World Peace Foundation's December 2024 synthesis table. The table covers 1870–2024 and was posted in January 2025. It is an event catalogue, with selected mortality estimates, rather than a complete record of every famine.
+China's famine of 1958–62 killed about 36 million people, more than the next three deadliest famines together; the episodes since 1870 with an estimate add up to about 140 million excess deaths. A catalogue of 88 historical famines and episodes of mass starvation, transcribed from the World Peace Foundation's December 2024 synthesis table. The table covers 1870–2024 and was posted in January 2025. It is an event catalogue, with selected mortality estimates, rather than a complete record of every famine.
 
 ## What stands out
 
