@@ -145,7 +145,7 @@
             "filter": "datum.rank <= 10"
           },
           {
-            "calculate": "(indexof(datum.location,'(')>0 ? slice(datum.location,0,indexof(datum.location,'(')-1) : datum.location) + ', ' + datum.date_source",
+            "calculate": "replace((indexof(datum.location,'(')>0 ? slice(datum.location,0,indexof(datum.location,'(')-1) : datum.location), 'Ukraine, western Russia & Belarus', 'Ukraine, Russia, Belarus') + ', ' + datum.date_source",
             "as": "label"
           }
         ],
