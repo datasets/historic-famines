@@ -145,7 +145,7 @@
             "filter": "datum.rank <= 10"
           },
           {
-            "calculate": "datum.location + ', ' + datum.date_source",
+            "calculate": "(indexof(datum.location,'(')>0 ? slice(datum.location,0,indexof(datum.location,'(')-1) : datum.location) + ', ' + datum.date_source",
             "as": "label"
           }
         ],
@@ -157,9 +157,10 @@
           "x": {
             "field": "deaths_numeric",
             "type": "quantitative",
-            "title": "Estimated excess deaths (millions)",
+            "title": "Estimated excess deaths",
             "axis": {
-              "format": "~s"
+              "format": "~s",
+              "tickCount": 5
             }
           },
           "y": {
@@ -168,7 +169,7 @@
             "sort": "-x",
             "title": null,
             "axis": {
-              "labelLimit": 330
+              "labelLimit": 170
             }
           },
           "tooltip": [
