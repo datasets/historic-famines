@@ -12,7 +12,7 @@ Seven of the 88 entries are selected, well-known cases below the table's usual t
 
 `excess_deaths_source` preserves the printed mortality string. `excess_deaths_estimate` contains its numeric value when the formatting is valid. A plus sign means a lower bound. A star means a minimum number, an ongoing crisis, **or** a case under ongoing active investigation; the table does not distinguish these meanings, so `source_starred` records the marker without choosing one. Parentheses identify below-threshold cases.
 
-The chart shows selected source estimates for the largest entries. Its points do not display uncertainty intervals, which the synthesis table does not provide. Do not treat the estimates as exact or sum them into an authoritative global total.
+The chart shows selected source estimates for the largest entries. Its points do not display uncertainty intervals, which the synthesis table does not provide. The estimates are not exact.
 
 ## Caveats
 
@@ -20,7 +20,7 @@ The chart shows selected source estimates for the largest entries. Its points do
 - Mortality attributed to mass starvation can include disease and other consequences of deprivation. For war, genocide and societal catastrophe entries, the methods exclude deaths from direct violence. This is broader than deaths individually attributable to lack of food, and broader than modern IPC famine classifications.
 - The source contains apparent errors. India 1899–1901 prints `1,000,00`; its numeric estimate is empty. Persia `1870-12`, Brazil `1876-19`, Armenians `1894-16` and Sudan `1998-89` retain their printed dates but have empty normalized end years. Start years preserve the first four printed digits and should not be taken as verified corrections. The source label `Tanganyika (Mau Mau)` is also retained despite appearing historically inconsistent. These fields require source investigation before fine-grained chronological analysis.
 - Merged date cells in the PDF apply 1931–33 to three USSR entries and 1941–44 to three Hungerplan entries; the dates are repeated across those rows here and marked in `quality_note`.
-- Historical geography and population groups do not map consistently to modern countries. Events can overlap in time and geography. No annual or decade allocation, modern-country mapping, or combined total has been invented.
+- Historical geography and population groups do not map consistently to modern countries. Events can overlap in time and geography. We have not split deaths by year or decade, or matched places to modern countries.
 - This snapshot ends in 2024. Omitted crises, including crises discussed after the table was compiled, are not evidence of an absence of famine. Recent starred estimates are especially provisional.
 
 ## Source and licence
